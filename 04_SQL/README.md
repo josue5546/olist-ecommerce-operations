@@ -1,3 +1,3 @@
-# SQL Analysis & Data Validation
+# SQL Analysis & Power BI Data Model 
 
-This folder contains the SQL scripts used for data validation, KPI calculations, seller and delivery-route analysis, and preparation of the Power BI analytical model. The queries provide technical evidence supporting the project's findings.
+This folder contains the SQL script used to prepare the analytical data model for the Power BI dashboard. It supports the calculation and visualisation of delivery performance, fulfilment efficiency, seller operations, geographical risks and customer satisfaction.
