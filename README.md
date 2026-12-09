@@ -145,15 +145,19 @@ The repository is organised into six folders so readers can move easily from the
 
 ## 8. Use of ChatGPT and AI-Assisted Analysis
 
-ChatGPT was used as an **analytical and technical assistant** throughout the project.
+## 8. Use of ChatGPT and AI-Assisted Analysis
 
-Its role included supporting the analytical framework, developing and refining SQL and Python code, troubleshooting technical issues, interpreting statistical results, improving dashboard planning, and helping structure the final reports and presentation materials.
+I used **ChatGPT as an analytical and technical assistant** throughout this project to support my workflow and improve the efficiency of my work.
 
-The practical implementation was carried out by the project author using Excel Power Query, MySQL, Python and Power BI. Queries, calculations and analytical outputs were executed and checked against expected results before being incorporated into the final deliverables.
+ChatGPT helped me structure the analytical approach, develop and refine SQL and Python code, troubleshoot technical issues, interpret statistical results, plan the Power BI dashboard, and organise the final reports and presentation materials.
 
-ChatGPT helped support the workflow, but the project was not presented as an autonomous AI-generated analysis.
+I carried out the practical implementation myself using Excel Power Query, MySQL, Python and Power BI. I executed the queries, performed the analyses, checked the calculations and validated the results before incorporating them into the final deliverables.
 
-**The objective was to demonstrate how generative AI can support a structured analytical process while maintaining human involvement, verification and responsibility for the final conclusions.**
+I used ChatGPT to support my work, not to replace my involvement in the analytical process. I remained responsible for executing the technical tasks and reviewing the outputs. 
+
+**My objective was also to demonstrate how I can use generative AI effectively in a professional analytical environment**, combining AI-assisted problem-solving with hands-on technical skills, critical thinking and independent verification.
+
+Overall, this approach allowed me to use AI as a productivity and learning tool.
 
 ## 9. Data Source and Reproducibility
 
