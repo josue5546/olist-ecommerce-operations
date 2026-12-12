@@ -148,8 +148,6 @@ The repository is organised into six folders so readers can move easily from the
 
 ## 8. Use of ChatGPT and AI-Assisted Analysis
 
-## 8. Use of ChatGPT and AI-Assisted Analysis
-
 I used **ChatGPT as an analytical and technical assistant** throughout this project to support my workflow and improve the efficiency of my work.
 
 ChatGPT helped me structure the analytical approach, develop and refine SQL and Python code, troubleshoot technical issues, interpret statistical results, plan the Power BI dashboard, and organise the final reports and presentation materials.
