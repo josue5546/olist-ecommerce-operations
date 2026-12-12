@@ -1,5 +1,8 @@
 # E-Commerce Operations & Customer Experience Analysis
-### Project 2 | Olist Brazilian Marketplace
+[← All Portfolio Projects](https://github.com/josue5546/Josue-Portfolio) | [Portfolio Website — EN / FR](https://josue5546.github.io/)
+
+---
+### Olist Brazilian Marketplace
 
 **Business Analytics | Operational Performance | Customer Experience | Statistical Analysis**
 
